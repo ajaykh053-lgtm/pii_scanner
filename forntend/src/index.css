@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #17212b;
+  --color-line: #dbe3e8;
+  --color-muted: #64748b;
+  --color-teal: #0f766e;
+  --color-teal-dark: #115e59;
+  --color-risk-high: #b91c1c;
+  --color-risk-critical: #b91c1c;
+  --font-display: "Segoe UI", sans-serif;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #f8fafc;
+  color: #17212b;
+  font-family: "Segoe UI", sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
