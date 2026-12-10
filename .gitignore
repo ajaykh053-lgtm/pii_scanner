@@ -1,1 +1,55 @@
+# Local environment settings and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments, bytecode, and test/build output
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+
+# Node dependencies, caches, and build/test output
+node_modules/
+dist/
+dist-ssr/
+.vite/
+.npm/
+.eslintcache
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+*.local
+
+# Local databases and SQLite sidecar files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+
+# Logs and operating-system files
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local editor settings
 .vscode/
+.idea/

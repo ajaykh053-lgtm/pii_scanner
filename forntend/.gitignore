@@ -11,6 +11,14 @@ node_modules/
 dist/
 dist-ssr
 *.local
+.vite/
+.npm/
+.eslintcache
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+.turbo/
 
 # Editor directories and files
 .vscode/*
